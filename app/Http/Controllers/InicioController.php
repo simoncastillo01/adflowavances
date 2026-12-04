@@ -2,24 +2,35 @@
 
 namespace App\Http\Controllers;
 
-use Illuminate\Http\Request;
-
 class InicioController extends Controller
 {
     public function index()
     {
-        $nombreProyecto = 'ADSO virtual';
+        $nombreProyecto = 'AdFlow';
 
-        $descripcion = 'Sistema de administración de categorías.';
+        $descripcion = 'Resumen general del sistema.';
 
         $modulos = [
-            'clientes',
-            'archivos',
-            'usuarios',
-            'configuracion',
-            'proyectos',
-            'tareas',
-            
+            [
+                'nombre' => 'Proyectos Activos',
+                'cantidad' => 3,
+                'icono' => 'P'
+            ],
+            [
+                'nombre' => 'Tareas Pendientes',
+                'cantidad' => 4,
+                'icono' => 'T'
+            ],
+            [
+                'nombre' => 'Clientes',
+                'cantidad' => 10,
+                'icono' => 'C'
+            ],
+            [
+                'nombre' => 'Usuarios Activos',
+                'cantidad' => 5,
+                'icono' => 'U'
+            ],
         ];
 
         return view('inicio', compact(

@@ -1,23 +1,38 @@
 @extends('layouts.app')
 
-@section('titulo', 'Inicio')
+@section('titulo', 'Dashboard')
 
 @section('contenido')
 
-    <section>
-        <h2>Administración de categorías</h2>
+<section class="dashboard">
 
-        <p>{{ $descripcion }}</p>
-    </section>
+    <div class="dashboard-header">
+        <div>
+            <h2>Dashboard</h2>
+            <p>Bienvenido de nuevo. Aquí está tu resumen de hoy.</p>
+        </div>
+    </div>
 
-    <section>
-        <h2>Módulos del sistema </h2>
+    <div class="contenedor-cards">
 
-        <ul>
-            @foreach ($modulos as $modulo)
-                <li>{{ $modulo }}</li>
-            @endforeach
-        </ul>
-    </section>
+        @foreach ($modulos as $modulo)
+
+            <div class="card">
+
+                <div class="card-icono">
+                    {{ $modulo['icono'] }}
+                </div>
+
+                <h3>{{ $modulo['cantidad'] }}</h3>
+
+                <p>{{ $modulo['nombre'] }}</p>
+
+            </div>
+
+        @endforeach
+
+    </div>
+
+</section>
 
 @endsection
