@@ -7,10 +7,16 @@
 <section class="dashboard">
 
     <div class="dashboard-header">
+
         <div>
             <h2>Dashboard</h2>
             <p>Bienvenido de nuevo. Aquí está tu resumen de hoy.</p>
         </div>
+
+        <button type="button">
+            + Nuevo proyecto
+        </button>
+
     </div>
 
     <div class="contenedor-cards">

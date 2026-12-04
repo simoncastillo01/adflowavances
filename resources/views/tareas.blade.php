@@ -3,12 +3,28 @@
 @section('titulo', 'Tareas')
 
 @section('contenido')
-    <h2>Administración de tareas</h2>
-    @foreach ($tareas as $tarea)
-                <li>{{ $tarea }}</li>
-    
-    @endforeach
 
-    <button type="button">Agregar Tarea</button>
+<section class="contenido-vista">
+
+    <div class="vista-header">
+
+        <div>
+            <h2>Administración de tareas</h2>
+            <p>Gestiona las tareas de tu agencia.</p>
+        </div>
+
+        <button type="button">
+            + Nueva tarea
+        </button>
+
+    </div>
+
+    <ul>
+        @foreach ($tareas as $tarea)
+            <li>{{ $tarea }}</li>
+        @endforeach
+    </ul>
+
+</section>
 
 @endsection
